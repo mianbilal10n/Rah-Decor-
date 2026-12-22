@@ -1,0 +1,6 @@
+{
+  "name": "Rah Decor",
+  "description": "Wedding planning and wedding decoration studio serving Vancouver, British Columbia, Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

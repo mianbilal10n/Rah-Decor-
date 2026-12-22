@@ -1,0 +1,7 @@
+# Robots.txt for Rah Decor (Vancouver, BC, Canada)
+# Replace placeholder sitemap domain with the confirmed production domain prior to launch.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.CA/sitemap.xml

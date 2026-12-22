@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Rah Decor Luxury Palette */
+  --color-ivory: #FAF8F3;
+  --color-champagne: #E8DCC5;
+  --color-antique-gold: #B89658;
+  --color-light-gold: #D5BD8A;
+  --color-pure-white: #FFFFFF;
+  --color-soft-beige: #F2EEE7;
+  --color-warm-taupe: #81776B;
+  --color-charcoal: #242321;
+  --color-dark-brown: #352E28;
+  --color-divider: #E7E0D5;
+  --color-whatsapp: #25D366;
+
+  /* Font families */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8F3;
+    color: #242321;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #B89658;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
